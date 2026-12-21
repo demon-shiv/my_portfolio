@@ -7,6 +7,7 @@ import Experience from "./components/Experience";
 import Projects from "./sections/Projects";
 import Contact from "./sections/Contact";
 import Footer from "./components/Footer";
+import FloatingWhatsApp from "./components/FloatingWhatsApp";
 import { ThemeProvider } from "./context/ThemeContext";
 
 function AppContent() {
@@ -21,6 +22,7 @@ function AppContent() {
                 <Projects />
                 <Contact />
                 <Footer />
+                <FloatingWhatsApp />
             </main>
         </>
     );
