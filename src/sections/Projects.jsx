@@ -1,9 +1,27 @@
 // src/sections/Projects.jsx
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { X, ArrowUpRight, Code2, Globe, Layers } from "lucide-react";
+import { X, ArrowUpRight, Code2, Globe, Layers, ExternalLink } from "lucide-react";
 
 const projects = [
+  {
+    title: "NuviFile – File Utility Toolkit",
+    category: "Full Stack",
+    description: "A modern online file utility platform offering image conversion, compression, resizing and PDF management tools.",
+    stack: ["Next.js", "React.js", "JavaScript", "Tailwind CSS", "Sharp", "PDF-lib"],
+    features: [
+      "Image Format Conversion (JPG, PNG, WEBP, AVIF and more)",
+      "Image Compression & Resizing",
+      "PDF Merger & Splitter",
+      "PDF to JPG Conversion",
+      "PDF Compression & Rotation",
+      "Multiple File Processing",
+      "ZIP Download Support",
+      "Responsive Design & SEO Optimization",
+    ],
+    role: "Full Stack Development",
+    liveUrl: "https://nuvifile.vercel.app/",
+  },
   {
     title: "HRMS – Human Resource Management System",
     category: "Full Stack",
@@ -147,6 +165,19 @@ export default function Projects() {
                 <p className="text-sm" style={{ color: "var(--muted)" }}>My Role</p>
                 <p className="mt-1 font-semibold">{selectedProject.role}</p>
               </div>
+              {selectedProject.liveUrl && (
+                <div className="mt-7">
+                  <a
+                    href={selectedProject.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={e => e.stopPropagation()}
+                    className="inline-flex items-center gap-2 rounded-lg bg-red-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-red-700"
+                  >
+                    Live Demo <ExternalLink size={16} />
+                  </a>
+                </div>
+              )}
             </motion.div>
           </motion.div>
         )}
