@@ -137,7 +137,21 @@ export default function Projects() {
                 <div className="mt-6 flex flex-wrap gap-2">
                   {project.stack.map(tech => <span key={tech} className="rounded-md border border-[var(--border)] px-2.5 py-1 text-xs text-[var(--muted)]">{tech}</span>)}
                 </div>
-                <div className="mt-6 flex items-center gap-2 text-sm font-semibold text-red-500">View Case Study <ArrowUpRight size={16} /></div>
+                <div className="mt-6 flex flex-wrap items-center justify-between gap-3 text-sm font-semibold">
+                  <span className="flex items-center gap-2 text-red-500">View Case Study <ArrowUpRight size={16} /></span>
+                  {project.liveUrl && (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener"
+                      onClick={e => e.stopPropagation()}
+                      aria-label={`Visit the live ${project.title.split(" – ")[0]} website`}
+                      className="inline-flex items-center gap-1.5 rounded-md border border-[var(--border)] px-3 py-1.5 text-xs text-[var(--muted)] transition-colors hover:border-red-500 hover:text-red-500"
+                    >
+                      Live Site <ExternalLink size={14} />
+                    </a>
+                  )}
+                </div>
               </motion.article>
             ))}
           </AnimatePresence>
