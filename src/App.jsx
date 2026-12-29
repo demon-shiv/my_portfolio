@@ -1,4 +1,4 @@
-// src/App.jsx
+// src/App.jsx  
 import Header from "./components/Header";
 import Hero from "./sections/Hero";
 import About from "./components/About";
