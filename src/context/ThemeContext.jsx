@@ -4,6 +4,8 @@ const ThemeContext = createContext();
 
 export function ThemeProvider({ children }) {
     const [theme, setTheme] = useState(() => {
+        // Pre-rendering at build time has no browser APIs, so fall back to the dark theme.
+        if (typeof window === "undefined") return "dark";
         const savedTheme = localStorage.getItem("portfolio-theme");
         if (savedTheme) return savedTheme;
         return window.matchMedia("(prefers-color-scheme: dark)").matches

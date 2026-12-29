@@ -5,7 +5,8 @@ import { motion, useInView, useMotionValue, useTransform, animate } from "framer
 function Counter({ value, suffix = "" }) {
     const ref = useRef(null);
     const isInView = useInView(ref, { once: true });
-    const count = useMotionValue(0);
+    // Pre-rendered HTML shows the final value; the browser still animates up from 0.
+    const count = useMotionValue(typeof window === "undefined" ? value : 0);
     const rounded = useTransform(count, latest => Math.round(latest));
 
     useEffect(() => {
@@ -60,9 +61,9 @@ function About() {
                     <div className="grid grid-cols-2 gap-5">
                         {stats.map((item) => (
                             <div key={item.label} className="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-7 text-center hover:border-red-500 transition-all duration-300 hover:-translate-y-2">
-                                <h3 className="text-4xl font-bold text-red-500">
+                                <p className="text-4xl font-bold text-red-500">
                                     <Counter value={item.value} suffix={item.suffix} />
-                                </h3>
+                                </p>
                                 <p className="text-sm text-[var(--muted)] mt-3">{item.label}</p>
                             </div>
                         ))}

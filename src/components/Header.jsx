@@ -31,7 +31,7 @@ function Header() {
                     SHIVAM <span className="text-red-500">UPADHYAY</span>
                 </a>
 
-                <nav className="hidden lg:flex items-center gap-6 xl:gap-8">
+                <nav aria-label="Main" className="hidden lg:flex items-center gap-6 xl:gap-8">
                     {navLinks.map(link => (
                         <a key={link} href={`#${link.toLowerCase()}`} className="text-sm font-medium text-[var(--muted)] hover:text-red-500 transition-colors">
                             {link}
@@ -61,8 +61,7 @@ function Header() {
                         animate={{ opacity: 1, height: "auto" }}
                         exit={{ opacity: 0, height: 0 }}
                         transition={{ duration: 0.25 }}
-                        className="lg:hidden overflow-hidden border-t border-[var(--border)]"
-                        style={{ background: "var(--bg)" }}
+                        className="lg:hidden overflow-hidden border-t border-[var(--border)] bg-[var(--bg)]"
                     >
                         <div className="px-5 py-4 flex flex-col">
                             {navLinks.map((link, index) => (

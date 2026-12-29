@@ -46,7 +46,7 @@ function Experience() {
                     <motion.div initial={{ height: 0 }} whileInView={{ height: "100%" }} viewport={{ once: true }} transition={{ duration: 1.5 }} className="absolute left-[9px] md:left-1/2 top-0 w-[2px] bg-red-500 md:-translate-x-1/2 origin-top"></motion.div>
                     {experiences.map((item, index) => (
                         <motion.div key={item.company} initial={{ opacity: 0, y: 50 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.6, delay: index * 0.2 }} className={`relative pl-10 md:pl-0 mb-12 last:mb-0 md:w-1/2 ${index % 2 === 0 ? "md:mr-auto md:pr-12" : "md:ml-auto md:pl-12"}`}>
-                            <div className="absolute left-0 md:left-auto md:right-[-9px] top-7 w-5 h-5 rounded-full bg-red-500 border-4 border-[var(--bg)] shadow-[0_0_15px_rgba(239,68,68,0.7)] z-10" style={index % 2 !== 0 ? { left: "-10px" } : {}}></div>
+                            <div className={`absolute ${index % 2 !== 0 ? "left-[-10px]" : "left-0 md:left-auto"} md:right-[-9px] top-7 w-5 h-5 rounded-full bg-red-500 border-4 border-[var(--bg)] shadow-[0_0_15px_rgba(239,68,68,0.7)] z-10`}></div>
                             <motion.div whileHover={{ y: -7, scale: 1.01 }} transition={{ duration: 0.25 }} className="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-6 md:p-8 hover:border-red-500 hover:shadow-[0_10px_40px_rgba(239,68,68,0.12)] transition-all duration-300">
                                 <div className="flex items-start justify-between gap-3 mb-5">
                                     <div className="w-12 h-12 rounded-xl bg-red-500/10 text-red-500 flex items-center justify-center">

@@ -21,9 +21,9 @@ function AppContent() {
                 <Experience />
                 <Projects />
                 <Contact />
-                <Footer />
-                <FloatingWhatsApp />
             </main>
+            <Footer />
+            <FloatingWhatsApp />
         </>
     );
 }

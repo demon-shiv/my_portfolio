@@ -1,0 +1,35 @@
+# Shivam Upadhyay - Full Stack Developer
+
+> Portfolio of Shivam Upadhyay, a Full Stack Developer based in Noida, India, with around 5 years of professional experience building responsive, scalable web applications with React.js, Node.js, Express.js, MySQL and MongoDB, plus WordPress, WooCommerce and Shopify websites.
+
+## About
+
+- Role: Full Stack Developer (React.js) at Code Calibre, Noida, India (Nov 2021 to present)
+- Earlier: Frontend Developer (Trainee) at Oxford Software Institute, Delhi, India (Jan 2020 to Jan 2021)
+- Also handles VPS and shared hosting, server configuration, domains, DNS, SSL and deployments
+
+## Skills
+
+- Frontend: React.js, JavaScript (ES6+), HTML5, CSS3, Bootstrap, jQuery, responsive design
+- Backend: Node.js, Express.js, REST APIs, JWT authentication, API integration
+- Database: MySQL, MongoDB, database design
+- CMS and e-commerce: WordPress, WooCommerce, Shopify, custom themes, plugin development
+- Hosting and deployment: VPS, shared hosting, cPanel, DNS, SSL, Git
+
+## Projects
+
+- [NuviFile](https://nuvifile.vercel.app/): online file utility toolkit for image conversion, compression, resizing and PDF tools (Next.js, React.js, Tailwind CSS)
+- HRMS: human resource management system with attendance, biometric integration, leave, shifts, payroll and role-based permissions (React.js, Node.js, Express.js, MySQL)
+- Employee Screenshot Capture System: desktop employee monitoring with configurable capture intervals and team-based access
+- Lead CRM and Sales Management: leads, sales pipeline, IMAP/SMTP mail integration, email tracking and multi-currency invoicing
+- Uptown Spaces: real estate portal with property listings, search and filters
+- AVCSL: WordPress and WooCommerce e-commerce platform with PayPal and Worldpay integrations
+- SEO CRM: task assignment and progress tracking for SEO teams
+- 30+ WordPress and WooCommerce client websites, plus Shopify store customization
+
+## Links
+
+- [Portfolio](https://my-portfolio-woad-five-50.vercel.app/)
+- [Resume (PDF)](https://my-portfolio-woad-five-50.vercel.app/resume.pdf)
+- [GitHub](https://github.com/demon-shiv)
+- [LinkedIn](https://www.linkedin.com/in/shivam-upadhyay-9b93b323b)

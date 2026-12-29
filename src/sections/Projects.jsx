@@ -108,7 +108,7 @@ export default function Projects() {
         <motion.div initial={{ opacity: 0, y: 25 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
           <p className="mb-3 text-sm font-semibold uppercase tracking-[4px] text-red-500">My Work</p>
           <h2 className="text-4xl font-bold md:text-5xl">Featured <span className="text-red-500">Projects</span></h2>
-          <p className="mt-4 max-w-2xl text-base leading-7" style={{ color: "var(--muted)" }}>
+          <p className="mt-4 max-w-2xl text-base leading-7 text-[var(--muted)]">
             A selection of applications and websites I've developed, covering full-stack development, business platforms and e-commerce solutions.
           </p>
         </motion.div>
@@ -124,7 +124,7 @@ export default function Projects() {
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           <AnimatePresence mode="popLayout">
             {filteredProjects.map((project, index) => (
-              <motion.article key={project.title} layout initial={{ opacity: 0, y: 25 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, scale: 0.95 }} transition={{ duration: 0.35, delay: index * 0.04 }} whileHover={{ y: -8 }} onClick={() => setSelectedProject(project)} className="group cursor-pointer rounded-2xl border p-6 transition-all duration-300 hover:border-red-500/60 hover:shadow-xl hover:shadow-red-500/5" style={{ background: "var(--card)", borderColor: "var(--border)" }}>
+              <motion.article key={project.title} layout initial={{ opacity: 0, y: 25 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, scale: 0.95 }} transition={{ duration: 0.35, delay: index * 0.04 }} whileHover={{ y: -8 }} onClick={() => setSelectedProject(project)} className="group cursor-pointer rounded-2xl border border-[var(--border)] bg-[var(--card)] p-6 transition-all duration-300 hover:border-red-500/60 hover:shadow-xl hover:shadow-red-500/5">
                 <div className="mb-8 flex items-center justify-between">
                   <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-red-500/10 text-red-500 transition-all duration-300 group-hover:bg-red-500 group-hover:text-white">
                     {project.category === "Full Stack" ? <Code2 size={23} /> : <Globe size={23} />}
@@ -133,9 +133,9 @@ export default function Projects() {
                 </div>
                 <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-red-500">{project.category}</p>
                 <h3 className="mb-3 text-xl font-bold">{project.title}</h3>
-                <p className="min-h-[72px] text-sm leading-6" style={{ color: "var(--muted)" }}>{project.description}</p>
+                <p className="min-h-[72px] text-sm leading-6 text-[var(--muted)]">{project.description}</p>
                 <div className="mt-6 flex flex-wrap gap-2">
-                  {project.stack.map(tech => <span key={tech} className="rounded-md border px-2.5 py-1 text-xs" style={{ borderColor: "var(--border)", color: "var(--muted)" }}>{tech}</span>)}
+                  {project.stack.map(tech => <span key={tech} className="rounded-md border border-[var(--border)] px-2.5 py-1 text-xs text-[var(--muted)]">{tech}</span>)}
                 </div>
                 <div className="mt-6 flex items-center gap-2 text-sm font-semibold text-red-500">View Case Study <ArrowUpRight size={16} /></div>
               </motion.article>
@@ -147,22 +147,22 @@ export default function Projects() {
       <AnimatePresence>
         {selectedProject && (
           <motion.div className="fixed inset-0 z-[100] flex items-center justify-center overflow-y-auto bg-black/80 p-4 backdrop-blur-sm" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setSelectedProject(null)}>
-            <motion.div initial={{ opacity: 0, y: 30, scale: 0.96 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: 20, scale: 0.96 }} transition={{ duration: 0.25 }} onClick={e => e.stopPropagation()} className="relative my-auto max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border p-6 md:p-9" style={{ background: "var(--card)", borderColor: "var(--border)" }}>
-              <button onClick={() => setSelectedProject(null)} className="absolute right-5 top-5 rounded-full border p-2 transition-colors hover:border-red-500 hover:text-red-500" style={{ borderColor: "var(--border)" }}><X size={20} /></button>
+            <motion.div initial={{ opacity: 0, y: 30, scale: 0.96 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: 20, scale: 0.96 }} transition={{ duration: 0.25 }} onClick={e => e.stopPropagation()} className="relative my-auto max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[var(--border)] bg-[var(--card)] p-6 md:p-9">
+              <button onClick={() => setSelectedProject(null)} aria-label="Close project details" className="absolute right-5 top-5 rounded-full border border-[var(--border)] p-2 transition-colors hover:border-red-500 hover:text-red-500"><X size={20} /></button>
               <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-red-500/10 text-red-500"><Layers size={24} /></div>
               <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-red-500">{selectedProject.category}</p>
               <h3 className="pr-8 text-2xl font-bold md:text-3xl">{selectedProject.title}</h3>
-              <p className="mt-4 leading-7" style={{ color: "var(--muted)" }}>{selectedProject.description}</p>
+              <p className="mt-4 leading-7 text-[var(--muted)]">{selectedProject.description}</p>
               <h4 className="mb-3 mt-8 font-semibold">Key Features</h4>
               <ul className="grid gap-3 sm:grid-cols-2">
-                {selectedProject.features.map(feature => <li key={feature} className="flex items-start gap-2 text-sm" style={{ color: "var(--muted)" }}><span className="mt-1 text-red-500">✦</span>{feature}</li>)}
+                {selectedProject.features.map(feature => <li key={feature} className="flex items-start gap-2 text-sm text-[var(--muted)]"><span className="mt-1 text-red-500">✦</span>{feature}</li>)}
               </ul>
               <h4 className="mb-3 mt-8 font-semibold">Technology Stack</h4>
               <div className="flex flex-wrap gap-2">
-                {selectedProject.stack.map(tech => <span key={tech} className="rounded-lg border px-3 py-2 text-sm" style={{ borderColor: "var(--border)" }}>{tech}</span>)}
+                {selectedProject.stack.map(tech => <span key={tech} className="rounded-lg border border-[var(--border)] px-3 py-2 text-sm">{tech}</span>)}
               </div>
-              <div className="mt-8 border-t pt-5" style={{ borderColor: "var(--border)" }}>
-                <p className="text-sm" style={{ color: "var(--muted)" }}>My Role</p>
+              <div className="mt-8 border-t border-[var(--border)] pt-5">
+                <p className="text-sm text-[var(--muted)]">My Role</p>
                 <p className="mt-1 font-semibold">{selectedProject.role}</p>
               </div>
               {selectedProject.liveUrl && (
