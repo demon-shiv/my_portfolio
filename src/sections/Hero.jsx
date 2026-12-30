@@ -16,9 +16,9 @@ function Hero() {
                     <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight break-words">
                         SHIVAM <span className="text-red-500">UPADHYAY</span>
                     </h1>
-                    <h2 className="text-xl md:text-2xl font-semibold mt-5">Full Stack Developer</h2>
+                    <h2 className="text-xl md:text-2xl font-semibold mt-5">Full Stack Developer in Noida, Delhi NCR</h2>
                     <p className="text-[var(--muted)] leading-7 sm:leading-8 mt-5 sm:mt-6 max-w-xl text-sm sm:text-base">
-                        Building scalable web applications and modern digital experiences using React.js, Node.js and modern web technologies.
+                        Building scalable web applications, HRMS and CRM systems and e-commerce websites with React.js, Next.js, Node.js, MongoDB, PHP and WordPress.
                     </p>
                     <div className="flex flex-wrap gap-3 mt-7">
                         {technologies.map(item => (

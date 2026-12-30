@@ -6,12 +6,12 @@ const skillGroups = [
     {
         title: "Frontend Development",
         icon: Code2,
-        skills: ["React.js", "JavaScript (ES6+)", "HTML5", "CSS3", "Bootstrap", "jQuery", "Responsive Design"]
+        skills: ["React.js", "Next.js", "JavaScript (ES6+)", "HTML5", "CSS3", "Bootstrap", "jQuery", "Responsive Design"]
     },
     {
         title: "Backend Development",
         icon: Server,
-        skills: ["Node.js", "Express.js", "REST APIs", "JWT Authentication", "Middleware", "API Integration"]
+        skills: ["Node.js", "Express.js", "PHP", "Laravel", "CodeIgniter", "REST APIs", "JWT Authentication", "Middleware", "API Integration"]
     },
     {
         title: "Database",

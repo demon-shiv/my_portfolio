@@ -6,6 +6,7 @@ import Skills from "./components/Skills";
 import Experience from "./components/Experience";
 import Projects from "./sections/Projects";
 import Contact from "./sections/Contact";
+import Faq from "./components/Faq";
 import Footer from "./components/Footer";
 import FloatingWhatsApp from "./components/FloatingWhatsApp";
 import { ThemeProvider } from "./context/ThemeContext";
@@ -20,6 +21,7 @@ function AppContent() {
                 <Skills />
                 <Experience />
                 <Projects />
+                <Faq />
                 <Contact />
             </main>
             <Footer />

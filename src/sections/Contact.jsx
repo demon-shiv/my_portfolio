@@ -9,7 +9,7 @@ function getContactDetails(email) {
   return [
     { icon: Mail, label: "Email", value: email || "Send me an email", link: email ? `mailto:${email}` : null },
     { icon: Phone, label: "Phone", value: "+91 6306932533", link: "tel:+916306932533" },
-    { icon: MapPin, label: "Location", value: "Noida, India", link: null },
+    { icon: MapPin, label: "Location", value: "Noida, Delhi NCR, India", link: null },
   ];
 }
 
@@ -28,7 +28,7 @@ export default function Contact() {
           <p className="mb-3 text-sm font-semibold uppercase tracking-[4px] text-red-500">Get In Touch</p>
           <h2 className="text-4xl font-bold md:text-5xl">Let's Work <span className="text-red-500">Together</span></h2>
           <p className="mt-4 max-w-2xl leading-7 text-[var(--muted)]">
-            Have a project in mind or looking for a Full Stack Developer? Feel free to reach out. I'd be happy to connect and discuss opportunities.
+            Have a project in mind or looking for a Full Stack Developer in Noida, Delhi, Ghaziabad or Gurugram, or for remote work? Feel free to reach out. I'd be happy to connect and discuss opportunities.
           </p>
         </motion.div>
 
