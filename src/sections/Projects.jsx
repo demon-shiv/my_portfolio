@@ -5,6 +5,26 @@ import { X, ArrowUpRight, Code2, Globe, Layers, ExternalLink } from "lucide-reac
 
 const projects = [
   {
+    title: "SplitKaro – Bill Splitter for Groups",
+    category: "Full Stack",
+    description: "A bill splitting app for trips, flats, offices and parties that tracks shared expenses, simplifies debts and lets friends settle up with one-tap UPI links.",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
+    features: [
+      "Groups & Events with Separate Totals",
+      "Multiple Payers per Expense",
+      "Equal, Exact, Percentage & Share Splits",
+      "Debt Simplification (Fewest Payments)",
+      "One-Tap UPI Settle-Up Links",
+      "Email & WhatsApp Summaries and Reminders",
+      "Recurring Expenses",
+      "Reports with Charts, CSV & PDF Export",
+      "Quick Split without Sign-Up",
+      "Dark Mode & Installable PWA",
+    ],
+    role: "Full Stack Development",
+    liveUrl: "https://bill-splitter-eight-self.vercel.app/",
+  },
+  {
     title: "NuviFile – File Utility Toolkit",
     category: "Full Stack",
     description: "A modern online file utility platform offering image conversion, compression, resizing and PDF management tools.",
