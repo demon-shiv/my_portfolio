@@ -1,8 +1,9 @@
 // src/sections/Contact.jsx
 import { motion } from "framer-motion";
-import { Mail, Phone, MapPin, ArrowUpRight } from "lucide-react";
+import { Mail, Phone, MapPin } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { useEmail } from "../utils/contact";
+import ContactForm from "../components/ContactForm";
 
 function getContactDetails(email) {
   return [
@@ -68,18 +69,13 @@ export default function Contact() {
             </div>
           </motion.div>
 
-          <motion.div initial={{ opacity: 0, x: 25 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} className="flex flex-col justify-center rounded-2xl border border-[var(--border)] bg-[var(--card)] p-7 md:p-10">
-            <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-red-500/10 text-red-500">
-              <Mail size={27} />
-            </div>
-            <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-red-500">Have an opportunity?</p>
-            <h3 className="text-3xl font-bold leading-tight md:text-4xl">Let's build something meaningful together.</h3>
-            <p className="mt-5 leading-7 text-[var(--muted)]">
-              I'm open to discussing Full Stack Development projects, collaborations and new career opportunities.
+          <motion.div initial={{ opacity: 0, x: 25 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} className="relative rounded-2xl border border-[var(--border)] bg-[var(--card)] p-7 md:p-9">
+            <p className="mb-2 text-sm font-semibold uppercase tracking-wider text-red-500">Have an opportunity?</p>
+            <h3 className="text-2xl font-bold">Send me a message</h3>
+            <p className="mt-3 mb-7 text-sm leading-6 text-[var(--muted)]">
+              I'm open to Full Stack Development projects, collaborations and new career opportunities.
             </p>
-            <a href={email ? `mailto:${email}?subject=Let's%20Connect` : "#contact"} className="mt-8 inline-flex w-fit items-center gap-3 rounded-lg bg-red-600 px-6 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-red-700 hover:shadow-lg hover:shadow-red-500/20">
-              Send Me an Email <ArrowUpRight size={18} />
-            </a>
+            <ContactForm />
           </motion.div>
         </div>
       </div>
