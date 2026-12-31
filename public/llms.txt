@@ -18,7 +18,7 @@
 
 ## Projects
 
-- [SplitKaro](https://bill-splitter-eight-self.vercel.app/): bill splitter for trips, flats, offices and parties with flexible splits, debt simplification and UPI settle-up links (Next.js, TypeScript, Node.js, Express.js, MongoDB)
+- [BaantLo](https://bill-splitter-eight-self.vercel.app/): bill splitter for trips, flats, offices and parties with flexible splits, debt simplification and UPI settle-up links (Next.js, TypeScript, Node.js, Express.js, MongoDB)
 - [NuviFile](https://nuvifile.vercel.app/): online file utility toolkit for image conversion, compression, resizing and PDF tools (Next.js, React.js, Tailwind CSS)
 - HRMS: human resource management system with attendance, biometric integration, leave, shifts, payroll and role-based permissions (React.js, Node.js, Express.js, MySQL)
 - Employee Screenshot Capture System: desktop employee monitoring with configurable capture intervals and team-based access

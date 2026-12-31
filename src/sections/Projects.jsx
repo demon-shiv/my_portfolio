@@ -5,7 +5,7 @@ import { X, ArrowUpRight, Code2, Globe, Layers, ExternalLink } from "lucide-reac
 
 const projects = [
   {
-    title: "SplitKaro – Bill Splitter for Groups",
+    title: "BaantLo – Bill Splitter for Groups",
     category: "Full Stack",
     description: "A bill splitting app for trips, flats, offices and parties that tracks shared expenses, simplifies debts and lets friends settle up with one-tap UPI links.",
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
